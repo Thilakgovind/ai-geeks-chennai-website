@@ -4,6 +4,17 @@ A community website for finding the next AI Geeks Chennai meetup, revisiting pas
 
 > **Repository status: documentation only.** The website application and media are not published in this repository, and this repository is not a live deployment. The features below describe the latest locally tested build, not features available to run from this checkout.
 
+
+![AI Geeks Chennai concept: responsive event portal with speakers and memories](docs/images/community-mockup.svg)
+
+*Design mockup, not a screenshot. The illustrations are original documentation assets; event photography is not included here.*
+
+## End goal
+
+Build a Chennai-first community site that answers three questions quickly: **What’s next? Who should I learn from? How can I take part?** Keep the immersive intro and photo hallway for people who want them, but make the date, venue, tickets and community links easy to reach without waiting for animation.
+
+**Release bar:** A readable phone layout, real credited event assets, one clear action per section, and a tested Cloudflare preview. No fake live indicators or leaderboard entries. Aim to change one feature at a time, with a before/after that teammates can actually see.
+
 ## Feature guide
 
 | Feature | What the local build does |
@@ -20,6 +31,89 @@ A community website for finding the next AI Geeks Chennai meetup, revisiting pas
 | **Talk proposals** | Lets a contributor compose and preview a pitch and save a draft locally. Drafts are not sent automatically. |
 | **Projects** | Shows approved community projects and keeps submissions in a private review queue. Public intake still needs organizer setup. |
 | **Daily games and leaderboard** | Six playable tech challenges, daily progress, streaks, and a Chennai-midnight reset. Shared ranking was tested in isolation but is not enabled publicly. |
+
+
+## Architecture
+
+| Layer | Current local stack | Release direction |
+| --- | --- | --- |
+| Pages and UI | Next.js, React, TypeScript; CSS and Tailwind utilities | Keep event content, community workflows, and motion components separate. |
+| Motion | React components and a browser-rendered neural web; GSAP, Lenis, Framer Motion and Three.js are in the dependency manifest | Keep native scrolling usable. Support touch, keyboard and reduced motion; don’t make navigation depend on an effect. |
+| Content | Event, speaker and poster metadata plus credited media | Require source and reuse checks before adding assets to a shared or public build. |
+| Visitor state | Device-local saved sessions, drafts and practice progress | Keep organizer-controlled streams, reviews and ranked scores disabled until configured and tested. |
+| Runtime | Local Next.js build and Chromium checks | Planned: Cloudflare Workers via OpenNext, preview first and production after review. |
+
+```mermaid
+flowchart LR
+    Visitor["Visitor on mobile or desktop"] --> UI["Next.js and React pages"]
+    UI --> Motion["Optional browser motion and neural web"]
+    UI --> Content["Events, speakers and credited media"]
+    UI --> Local["On-device saves, drafts and practice"]
+    UI --> Checkout["Official event checkout"]
+    UI -. "Configured separately" .-> Review["Organizer review, broadcast and verified ranks"]
+```
+
+### How the neural web works
+
+![Neural web concept showing equal nodes, nearby edges and a pointer highlight](docs/images/neural-web.svg)
+
+The “neural web” is a **visual interaction**, not a trained model and not a webhook. Pointer movement affects nearby nodes and connections, while the page content stays readable and interactive. The visual should never block scrolling, navigation or the reduced-motion path.
+
+```mermaid
+flowchart TD
+    Input["Open the site"] --> Choice{"Reduced motion or Lite mode?"}
+    Choice -->|Yes| Quiet["Show the calmer view and usable navigation"]
+    Choice -->|No| Web["Draw nodes and connecting edges"]
+    Web --> InputMove["Read pointer or touch position"]
+    InputMove --> Nearby["Highlight nearby connections"]
+    Nearby --> Settle["Ease back toward rest"]
+    Settle --> Web
+```
+
+## Design system and next visual pass
+
+- **Color:** Preserve the supplied multicolor panel. For the current local build, the motion chapters already include violet, teal, cobalt, coral and magenta treatments. Treat those as the existing baseline, not a substitute for the exact reference swatches. Keep text contrast high and reserve strong gradients for landmarks such as the hero or a section opener.
+- **Type:** The current pairing is [Cabinet Grotesk](https://www.fontshare.com/fonts/cabinet-grotesk) and [Satoshi](https://www.fontshare.com/fonts/satoshi). Compare [Author](https://www.fontshare.com/fonts/author) for editorial headings and [General Sans](https://www.fontshare.com/fonts/general-sans) for UI labels against real agenda, speaker and ticket copy. Keep a pairing only if it improves line breaks and mobile readability.
+- **Spacing:** Use a consistent inner gap for related controls, a visibly larger gap between content groups, and a wider outer gutter on desktop. Test 320, 390 and 768 px widths before accepting any layout. Keep type over a quiet surface even when the surrounding section is vivid.
+- **Next targeted edit:** Lead with the earlier Chennai rail / Chengalpattu Dev Carnival artwork rather than the purple announcement. Verify the exact original first, then keep the venue, date, organizer checkout, promo code and credit together. No new artwork is needed.
+
+## Collaborating
+
+```mermaid
+flowchart LR
+    Issue["Pick one feature or issue"] --> Reference["Link a reference and state what to borrow"]
+    Reference --> Branch["Make the smallest useful change on a branch"]
+    Branch --> QA["Check mobile, desktop, keyboard and reduced motion"]
+    QA --> PR["Open a PR with before and after evidence"]
+    PR --> Decision{"Maintainer approval?"}
+    Decision -->|Revise| Branch
+    Decision -->|Approve| Preview["Merge docs or publish an approved preview"]
+```
+
+1. **Docs and design:** Open an issue or PR here. Give the feature, the problem, a reference link and one testable success criterion.
+2. **Application changes:** Work from the authorized application checkout, on a feature branch. Capture what changed, what was tested, and what was left alone. Do not add internal code or event assets to this public repo without release clearance.
+3. **Review:** Check the real user action, not just a build log. If the change doesn’t help, record why, revert or refine it, and retest. Use [Playwright](https://github.com/microsoft/playwright) as a reference for repeatable browser checks.
+4. **A good PR:** One scope, before/after evidence, a source and credit for each new asset, and no secrets. Keep production deployment separate from documentation changes.
+
+## Cloudflare rollout
+
+Cloudflare hosting is planned; this documentation push did not deploy the application. The intended path is [Cloudflare Workers’ Next.js guide](https://developers.cloudflare.com/workers/framework-guides/web-apps/nextjs/) with the [OpenNext Cloudflare adapter](https://github.com/opennextjs/opennextjs-cloudflare).
+
+```mermaid
+flowchart LR
+    Source["Approved application source"] --> CI["Typecheck, build and browser checks"]
+    CI --> Adapter["OpenNext Cloudflare build"]
+    Adapter --> Staging["Workers preview or staging"]
+    Staging --> Gate{"Routes, assets and integrations pass?"}
+    Gate -->|No| CI
+    Gate -->|Yes and approved| Public["Production Worker and custom domain"]
+```
+
+- [ ] Confirm the release source and media reuse rights; this docs repo alone cannot deploy the site.
+- [ ] Check the Next.js app and runtime-dependent routes against OpenNext. Test a Wrangler preview before configuring production.
+- [ ] Set secrets and bindings outside Git. Validate persistence for projects and ranked scores on the real Worker runtime before enabling them.
+- [ ] Smoke-test event routes, assets, checkout links, offline states, accessibility and mobile layout.
+- [ ] Have a maintainer approve the custom domain, production deploy and rollback procedure.
 
 ## UI boosters
 
