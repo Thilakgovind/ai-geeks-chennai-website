@@ -19,3 +19,12 @@ Use these checks on every revision. Identify the active step, test it, then comm
 15. Work locally or on a review branch, with before/after and desktop/mobile checks. Leave hosting, domain and public rollout for separate approval.
 
 See [README](../README.md#current-direction-gdg-inspired-archive-ai-geeks-work-first) and the [Motion playbook](MOTION-PLAYBOOK.md).
+
+## Scope for the next review build
+
+- Start with the actual Ashik portfolio layout and a measured reduction in homepage intro wait. Keep the existing AI Geeks logo landing and cursor-reactive network; no new motion should block navigation or the first render.
+- Reuse only the Memories introduction and its original asset on Home; retain the full GDG-inspired hallway and swipe in its dedicated route.
+- Work one interaction at a time: scroll logo, Magnetic Filings, Shared Layout, then compare Transition Lab and Origami without applying both globally.
+- Surface project domains, speaker applications, separate sign-in, and a dedicated Dev Carnival page with the approved Chennai-style poster and promo code. Use Namma Flutter Merch only for the collection/card treatment.
+- Embed one existing licensed technical game first. Keep daily tasks and the dynamic overall leaderboard distinct; do not represent unverified browser scores as public ranks.
+- Document preview, cold-load measurements, checks, and what is not live at every checkpoint. See the [README scope and release gates](../README.md#next-build-review-first-then-release).
