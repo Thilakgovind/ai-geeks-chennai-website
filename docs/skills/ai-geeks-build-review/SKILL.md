@@ -20,3 +20,7 @@ The current user request is local only. Cloudflare readiness can be reviewed, bu
 ## Krusta guide
 
 Use the actual [AI Geeks mascot source](https://github.com/aaryajain-tech/AIGeeks_3D_Mascot) and supplied mockups. Upstream spells it “Crysta”; use “Krusta” as the requested site-facing guide label. Keep the original artwork intact. No license was found in the repository root; keep original files local and do not redistribute the source/assets without the owner's authorization. The guide should link to real workshops, games, projects and speaker application; never require the 3D asset for site navigation. Use a lightweight first state, load 3D only on request, and keep keyboard, touch, reduced-motion, and missing-asset fallbacks.
+
+## Visual acceptance
+
+Compare the current integrated localhost build, not the rejected earlier layout, with the actual [Ashik portfolio](https://ash-port-main.vercel.app/) at a phone and desktop width. Preserve AI Geeks typography rather than copying private fonts: Cabinet Grotesk for home headings, Satoshi for introductory/body copy. Keep the work-first intro compact and confirm its first paint has no blocking overlay; the original cinematic intro is opt-in. Check the home Works cards for one column on phone and two on desktop, real covers, readable spacing, correct destination links, and no horizontal overflow. Do not equate CSS declarations or an HTTP 200 with a rendered browser test. If the user requests quiet work, keep review automated and do not open a visible preview or send a status message.
