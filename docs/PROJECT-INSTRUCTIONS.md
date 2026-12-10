@@ -28,3 +28,16 @@ See [README](../README.md#current-direction-gdg-inspired-archive-ai-geeks-work-f
 - Surface project domains, speaker applications, separate sign-in, and a dedicated Dev Carnival page with the approved Chennai-style poster and promo code. Use Namma Flutter Merch only for the collection/card treatment.
 - Embed one existing licensed technical game first. Keep daily tasks and the dynamic overall leaderboard distinct; do not represent unverified browser scores as public ranks.
 - Document preview, cold-load measurements, checks, and what is not live at every checkpoint. See the [README scope and release gates](../README.md#next-build-review-first-then-release).
+
+## Parallel build and final review
+
+Use separate branches/worktrees, one owner per feature and one commit per tested increment. Do not let multiple tools rewrite the same files.
+
+| Lane | Owns |
+| --- | --- |
+| Ashik + UI | Actual Ashik reference and homepage proportions; faster intro; gradient and UI cleanup. Use FormsReach for covers, ForturaTech for hierarchy and Namma Flutter Merch for card collections. |
+| AI Geeks identity + motion | Preserve GDG Memories opening asset and gallery behavior; existing AI Geeks neural web and logo; then independent prototypes for scroll logo, Magnetic Filings, Shared Layout and either Transition Lab or Origami. |
+| Feature integration | Embed licensed Botbright first as practice, then verify existing ranked scoring separately; domain-filtered student projects, speaker cards and application, sign-in entry and Dev Carnival event page. |
+| Release review | Review and integrate the feature commits, verify routes and asset permissions, run desktop/mobile and cold-load checks, run a production build, and test durable auth, submissions and scoring on Cloudflare staging before enabling writes. |
+
+Use Codex first for build/review. If a separate public-reference review or fallback is needed, use Google AI Studio with public materials only; use Antigravity sparingly. Do not copy or upload Ashik's private source, licenses' restricted material, credentials, or personal records to other tools. Six to seven hours is a review target, not a production release promise; report the actual tested status at checkpoint.
