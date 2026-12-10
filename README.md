@@ -34,13 +34,30 @@ Build a Chennai-first community site that answers three questions quickly: **Wha
 
 
 
+## Website previews
+
+![Desktop screenshot showing the YuniQ opening chapter, neural web and horizontal chapter selector](docs/images/home-desktop.jpg)
+
+**Desktop:** The opening chapter pairs the real YuniQ meetup photo with the story, chapter controls, and a direct link to the photo library.
+
+<details>
+<summary>View the mobile homepage</summary>
+
+![Mobile screenshot showing the YuniQ image above the headline and stacked chapter controls](docs/images/home-mobile.jpg)
+
+**Mobile:** The image moves above the headline and the chapter selector wraps, so the page can be read and used without horizontal overflow.
+
+</details>
+
+These are screenshots of the local preview, not a deployed site.
+
 ## Photo previews
 
 ### Speakers
 
 ![Four speaker portraits with names and meetup labels](docs/images/speakers.gif)
 
-From left to right in the reel: **D. Meenakshi Sundaram**, **Pryadarshne Dharmaraj**, and **Samvardhan V G** at the YuniQ meetup, followed by **Jothika Ravichandran** at the Talentship meetup. Portraits are cropped from the AI Geeks Chennai [YuniQ announcement](https://www.linkedin.com/posts/ai-geeks-chennai_hello-geeks-we-have-organized-a-ai-meetup-activity-7269249507408637953-m7Qw) and [Talentship announcement](https://www.linkedin.com/posts/ai-geeks-chennai_aigeeks-aicommunity-langchain-activity-7432084896128512000-NXKF).
+In the reel, in order: **D. Meenakshi Sundaram**, **Pryadarshne Dharmaraj**, and **Samvardhan V G** at the YuniQ meetup, followed by **Jothika Ravichandran** at the Talentship meetup. Portraits are cropped from the AI Geeks Chennai [YuniQ announcement](https://www.linkedin.com/posts/ai-geeks-chennai_hello-geeks-we-have-organized-a-ai-meetup-activity-7269249507408637953-m7Qw) and [Talentship announcement](https://www.linkedin.com/posts/ai-geeks-chennai_aigeeks-aicommunity-langchain-activity-7432084896128512000-NXKF).
 
 ### Events
 
