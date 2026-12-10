@@ -48,6 +48,32 @@ Open http://localhost:3000. For release checks, run npm run build and npm run te
 [Download the docs and preview ZIP](https://github.com/Thilakgovind/ai-geeks-chennai-website/raw/refs/heads/main/downloads/ai-geeks-public-preview.zip). It includes the README, two GIFs, and the concept illustrations, but not the application source.
 
 
+## Screenshots from the AI Geeks build
+
+Captured from the same application source as the public release. These are **AI Geeks Chennai** pages, not screenshots of GDG Chennai or Chennai React. The references informed the event organization and motion, not the community branding or content.
+
+### Memories: event archive and scroll-through hallway
+
+![AI Geeks Memories page with photo previews from four different events](docs/images/release-memories.jpg)
+
+The archive groups **55 photos from 10 AI Geeks events**. Visitors can jump to the contact sheet or move through the GDG-inspired scroll hallway.
+
+![An in-motion frame of the AI Geeks Memories hallway](docs/images/release-hallway.jpg)
+
+This is a frame from the actual hallway animation. The interactive version moves through different event photos as the visitor scrolls.
+
+### Events: next meetup and venue
+
+![AI Geeks Community Events page with the second anniversary date, venue and actions](docs/images/release-events.jpg)
+
+The next-meetup card puts the date, venue, event details and travel information together before the event archive.
+
+### Agenda: past programs and saved sessions
+
+![AI Geeks Agenda page with the YuniQ December meetup and session controls](docs/images/release-agenda.jpg)
+
+The agenda separates past event programs and lets visitors expand and save sessions on their own device.
+
 ## Photo previews
 
 ### Speakers
