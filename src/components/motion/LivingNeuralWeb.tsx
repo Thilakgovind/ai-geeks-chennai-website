@@ -17,10 +17,8 @@ export function LivingNeuralWeb() {
     if (!canvas || staticBaseline) return;
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
-    const logo = new Image();
-    logo.src = "/community-assets/ai-geeks-community.png";
     let width = 0, height = 0, frame = 0, previous = 0, time = 0;
-    let lastY = window.scrollY, beat = 0, spread = smooth(lastY / (window.innerHeight * .8));
+    let lastY = window.scrollY, beat = 0, spread = .72;
     let pointerX = -1000, pointerY = -1000, driftX = 0, driftY = 0;
     const resize = () => {
       const dpr = Math.min(window.devicePixelRatio || 1,1.5);
@@ -44,9 +42,9 @@ export function LivingNeuralWeb() {
       const y = window.scrollY;
       beat = Math.max(Math.min(1,Math.abs(y-lastY)/45),beat*.91);
       lastY = y;
-      spread = mix(spread,smooth(y/(height*.8)),.14);
+      spread = mix(spread,.72 + .28*smooth(y/(height*.7)),.14);
       const narrow = width < 640;
-      const cx = width*(narrow ? .78 : .83), cy = height*.23;
+      const cx = width*.50, cy = height*.46;
       driftX = mix(driftX,pointerX >= 0 ? (pointerX/width-.5)*36 : 0,.15);
       driftY = mix(driftY,pointerY >= 0 ? (pointerY/height-.5)*28 : 0,.15);
       const scale = narrow ? .22 : .37;
@@ -67,7 +65,7 @@ export function LivingNeuralWeb() {
       };
       points.forEach((p,i) => {
         const r = (i===3 || i===6 ? 2.8 : 1.8)+light(p)*1.5;
-        dot(p.x,p.y,r*2.9,"rgba(123,216,255,"+(.12+light(p)*.25)+")");
+
         dot(p.x,p.y,r,i===3 || i===6 ? "#f7efe1" : (i % 3 === 0 ? "#931732" : "#91aad5"));
       });
       routes.forEach((route,i) => {
@@ -76,19 +74,10 @@ export function LivingNeuralWeb() {
         const x = mix(p.x,q.x,f), yy = mix(p.y,q.y,f);
         const fade = smooth(travel*3)*smooth(((route.length-1)-travel)*3);
         ctx.globalAlpha = fade;
-        dot(x,yy,7+beat*2,"rgba(147,23,50,.29)");dot(x,yy,2.1+beat,"#f7efe1");
+        dot(x,yy,2.1+beat,"#f7efe1");
         ctx.globalAlpha = 1;
       });
-      if (logo.complete && logo.naturalWidth && spread < .82) {
-        const size = mix(narrow?36:54,14,spread), x=cx+driftX, yy=cy+driftY;
-        ctx.save();
-        ctx.globalAlpha=1-smooth(spread/.82);
-        dot(x,yy,size/2+2,"#91aad5");
-        ctx.beginPath();ctx.arc(x,yy,size/2,0,Math.PI*2);ctx.clip();
-        ctx.drawImage(logo,x-size/2,yy-size/2,size,size);
-        ctx.restore();
-      }
-      const state = spread > .8 ? "open" : spread > .12 ? "expanding" : "logo";
+      const state = spread > .8 ? "open" : "flowing";
       if (canvas.dataset.webState !== state) canvas.dataset.webState=state;
     };
     const resume = () => {
@@ -109,6 +98,6 @@ export function LivingNeuralWeb() {
     };
   },[staticBaseline]);
 
-  return staticBaseline ? <div aria-hidden="true" className="aig-neural-backdrop"><div /></div>
+  return staticBaseline ? null
     : <canvas ref={ref} data-neural-live className="aig-living-web" aria-hidden="true" />;
 }
