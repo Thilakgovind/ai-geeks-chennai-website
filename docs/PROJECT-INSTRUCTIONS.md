@@ -31,6 +31,8 @@ See [README](../README.md#current-direction-gdg-inspired-archive-ai-geeks-work-f
 
 ## Parallel build and final review
 
+Use the [AI Geeks build and self-review skill](skills/ai-geeks-build-review/SKILL.md) for each feature and the final integrated check.
+
 Use separate branches/worktrees, one owner per feature and one commit per tested increment. Do not let multiple tools rewrite the same files.
 
 | Lane | Owns |
