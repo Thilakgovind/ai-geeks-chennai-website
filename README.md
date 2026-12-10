@@ -52,6 +52,13 @@ Open http://localhost:3000. For release checks, run npm run build and npm run te
 
 Captured from the same application source as the public release. These are **AI Geeks Chennai** pages, not screenshots of GDG Chennai or Chennai React. The references informed the event organization and motion, not the community branding or content.
 
+### Home: Chennai rail palette
+
+![AI Geeks homepage with Chennai rail colors, real YuniQ photo and translucent film controls](docs/images/release-home-rail.jpg)
+
+The rail reference supplies the red, burgundy, cream and deep blue stripes. **Explore events** gives visitors a direct way into the calendar, while the film is still playable and swipeable.
+
+
 ### Memories: event archive and scroll-through hallway
 
 ![AI Geeks Memories page with photo previews from four different events](docs/images/release-memories.jpg)
@@ -132,6 +139,8 @@ flowchart TD
 ```
 
 ## Design system and next visual pass
+
+**Design references:** [GDG Chennai Memories](https://devfest.gdgchennai.in/memories) for scroll storytelling, [Chennai React](https://www.chennaireact.in/) for event discovery, [Tamil Nadu Java User Group](https://tamilnadujug.org/) for a regional community voice, and [Apple materials guidelines](https://developer.apple.com/design/human-interface-guidelines/materials) for restrained translucent controls. The homepage stripes use the supplied Chennai rail palette.
 
 - **Color:** Preserve the supplied multicolor panel. For the current local build, the motion chapters already include violet, teal, cobalt, coral and magenta treatments. Treat those as the existing baseline, not a substitute for the exact reference swatches. Keep text contrast high and reserve strong gradients for landmarks such as the hero or a section opener.
 - **Type:** The current pairing is [Cabinet Grotesk](https://www.fontshare.com/fonts/cabinet-grotesk) and [Satoshi](https://www.fontshare.com/fonts/satoshi). Compare [Author](https://www.fontshare.com/fonts/author) for editorial headings and [General Sans](https://www.fontshare.com/fonts/general-sans) for UI labels against real agenda, speaker and ticket copy. Keep a pairing only if it improves line breaks and mobile readability.
