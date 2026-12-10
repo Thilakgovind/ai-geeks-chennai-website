@@ -32,6 +32,20 @@ The private Ashik portfolio source was pulled and inspected at `6cee165` on an a
 
 Start with the [project change checklist](docs/PROJECT-INSTRUCTIONS.md), [motion implementation and test plan](docs/MOTION-PLAYBOOK.md), and [collaborator instructions](CONTRIBUTING.md).
 
+## Next build: review first, then release
+
+| Area | Build and verify |
+| --- | --- |
+| Homepage and intro | Use Ashik's current source as the layout reference, not the rejected mockup. Start with the compact intro and two-column Builds and Workshops collection; credit confirmed partners and keep upcoming events as secondary cards. No homepage timetable. Preserve the AI Geeks intro identity and logo landing; remove unnecessary wait and show usable content without waiting for motion. Compare cold loads before/after. Try a light, vibrant gradient with readable contrast. |
+| Memories | Reuse only the existing AI Geeks Memories opener and its relevant asset when referencing Memories elsewhere. Do not duplicate the full gallery onto Home. Preserve the GDG-inspired hallway and swipe behavior on the dedicated Memories page. |
+| Motion | Preserve the cursor-reactive neural web. Test intro reveal, card lift, Shared Layout, logo bounce and separate scroll-driven motion in separate changes. Try Transition Lab and Origami as isolated comparisons. Keep keyboard, touch, and reduced-motion fallbacks. |
+| Games | Start with one reusable, appropriately licensed technology game embedded inside the site, not an outbound link. Explain the daily task, scoring and streak first. Use the existing daily and overall leaderboard workflow; confirm trusted score submission and persistence before enabling ranked play. |
+| Projects and speakers | Add a domain-filtered student project showcase and route submissions to organizer review. Keep a separate Speakers directory using the Namma Flutter Merch collection as card inspiration: real photos, names, verified details, concise quotes or takeaways. Keep a distinct speaker application entry and a distinct sign-in entry. |
+| Dev Carnival | Keep a dedicated event page with the original approved Chennai-style poster, official organizer link, verified partner credit and copyable `AIGEEKSCHENNAI` promo code. Do not substitute the purple poster. |
+| Production gate | Review and test changes individually. Verify mobile and desktop, intro and gallery load, real login and persistence, permission boundaries for organizer queues, and actual leaderboard behavior on a Cloudflare preview before enabling live writes. |
+
+**Status:** This section is implementation scope, not a claim that these changes are live. Review branch first; production follows verification and release approval.
+
 ## End goal
 
 Build a Chennai-first community site that answers three questions quickly: **What have we built and taught? Who helped make it happen? How can I take part?** Keep the immersive intro and photo hallway for people who want them, but make the date, venue, tickets and community links easy to reach without waiting for animation.
