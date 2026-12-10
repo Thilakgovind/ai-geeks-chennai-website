@@ -17,7 +17,7 @@ import {
   HALLWAY_BACKDROP_CLASS,
 } from "@/components/motion/usePhotoHallway";
 import { useMotion } from "@/components/motion/MotionProvider";
-import { INTRO_SEEN_KEY, isNarrowViewport, shouldSkipHeavyAssets, shouldUseStaticBaseline } from "@/lib/motion-prefs";
+import { isNarrowViewport, shouldSkipHeavyAssets, shouldUseStaticBaseline } from "@/lib/motion-prefs";
 import { useClientValue } from "@/lib/useClientValue";
 import { clamp } from "@/lib/easing";
 import { hallwayPhotosFrom } from "@/lib/archive-roles";
@@ -32,10 +32,6 @@ const MOBILE_FLY_COUNT = 6;
  * hero cross-fades/zooms in over the tail so it fills the space with no gap.
  */
 const AUTOPLAY_TO = 0.8;
-
-function hasSeenIntro() {
-  return window.sessionStorage.getItem(INTRO_SEEN_KEY) !== null;
-}
 
 /**
  * True once the first boot on THIS document load has finished. Module scope, so
@@ -68,26 +64,18 @@ export function HeroMotion({ photos }: { photos: ArchivePhoto[] }) {
   // the server/no-JS render, hence the `true` default) drops to StaticHero.
   const liteAssets = useClientValue(shouldSkipHeavyAssets, true);
   const isDesktop = useClientValue(() => !isNarrowViewport(), true);
-  const seenIntro = useClientValue(hasSeenIntro, true);
   // Captured once at this mount: false on the first load of the document, true
   // on any later client-side return to `/` (see hasBootedThisLoad). The latter
   // skips the preloader entirely. Lazy useState (not a ref) so reading it in
   // render is clean — it never changes for the life of the component.
   const [alreadyBooted] = useState(() => hasBootedThisLoad);
-  // The bouncing preloader shows on the first non-baseline load of the document
-  // (something is genuinely loading then). The dots→brackets morph + enter CTA +
-  // flythrough are the one-time "intro", played only on the first visit of a
-  // session.
+  // Show the original interactive web on a document load, including refresh.
+  // In-app navigation back to home keeps the page immediately usable.
   const showLoader = !disableHallway && !alreadyBooted;
-  const playIntro = !disableHallway && !alreadyBooted && !seenIntro;
+  const playIntro = showLoader;
   const [revealDone, setRevealDone] = useState(false);
   const [entering, setEntering] = useState(false);
-  // The scroll lock must happen exactly once, at the start of the intro. It is
-  // undone by releaseIntro — and must NOT be re-applied afterwards. releaseIntro
-  // writes INTRO_SEEN_KEY, which flips `seenIntro` (and thus `playIntro`) on the
-  // next render; without this guard the lock effect would re-run and re-lock the
-  // page the moment the intro finished. (Refresh is unaffected: playIntro is
-  // already false there, so it never flips.)
+  // Lock at most once per mount; releaseIntro gives scrolling back.
   const lockedRef = useRef(false);
   // One-shot guard for the skip-path hero fade-in (see the layout effect).
   const skipFadeRef = useRef(false);
@@ -129,9 +117,7 @@ export function HeroMotion({ photos }: { photos: ArchivePhoto[] }) {
     document.body.style.overflow = "hidden";
     lenisRef.current?.stop();
     document.getElementById("main")?.setAttribute("aria-busy", "true");
-    // Only the first-visit intro hides + shrinks the hero (it eases back in as
-    // the flythrough lands). On a refresh the preloader just fades to reveal the
-    // hero already in place, so leave it untouched.
+    // The homepage eases back in as the photo fly-through lands.
     if (playIntro && heroWrapRef.current) gsap.set(heroWrapRef.current, { autoAlpha: 0, scale: 0.85 });
     // lenisRef is stable; the two refs are fixed for the mount. The gating flags
     // are the only inputs that re-run this.
@@ -144,7 +130,6 @@ export function HeroMotion({ photos }: { photos: ArchivePhoto[] }) {
     lenisRef.current?.start();
     document.body.style.overflow = "";
     document.getElementById("main")?.removeAttribute("aria-busy");
-    window.sessionStorage.setItem(INTRO_SEEN_KEY, "1");
     setEntering(false);
     setRevealDone(true);
   }, [lenisRef]);
@@ -205,9 +190,7 @@ export function HeroMotion({ photos }: { photos: ArchivePhoto[] }) {
     marqueeTextures,
     !showLoader,
     flyAssets,
-    // Only the first-visit intro holds the minimum bounce; a return to `/`
-    // within the session hands off as soon as the cached assets settle (see
-    // MIN_DURATION in useAssetsLoaded).
+    // Keep the minimum bounce only while the full intro is active.
     playIntro,
   );
 
@@ -246,14 +229,10 @@ export function HeroMotion({ photos }: { photos: ArchivePhoto[] }) {
   }, [revealDone]);
 
   // The hero is ALWAYS rendered here, in this exact tree position, whether or
-  // not the intro plays — so it never unmounts/remounts when the intro ends
-  // (releaseIntro writes intro-seen, which would otherwise flip `seenIntro` and
-  // swap render branches, tearing down its WebGL). Only the intro overlays
+  // not the intro plays. Only the intro overlays below are conditional.
   // below are conditional.
   //
-  // Which hero is safe to branch on, because `liteAssets` is read once on mount
-  // and cannot change without a reload (the toggle reloads the page) — unlike
-  // `seenIntro`, which flips mid-session and is what that rule is about.
+  // The lite toggle reloads the page rather than swapping the hero mid-intro.
   return (
     <>
       {/* Present the whole time. During the intro it starts hidden and zoomed

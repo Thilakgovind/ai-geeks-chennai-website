@@ -43,12 +43,13 @@ export function HomeBody({
       <LivingNeuralWeb />
 
       <div className="relative z-10">
-        <CommunityFilm photos={archivePhotos} />
         <div data-scroll-cue-section className="aig-home-signal">
           <SectionBoundary label="hero" fallback={<StaticHero />}>
             <HeroSection photos={archivePhotos} />
           </SectionBoundary>
         </div>
+
+        <CommunityFilm photos={archivePhotos} />
 
         <div data-scroll-cue-section className="aig-home-signal">
           <ReadySection />

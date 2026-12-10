@@ -1,5 +1,4 @@
 export const LITE_STORAGE_KEY = "devfest-lite";
-export const INTRO_SEEN_KEY = "devfest-intro-seen";
 
 export function prefersReducedMotion(): boolean {
   if (typeof window === "undefined") return false;

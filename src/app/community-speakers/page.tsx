@@ -75,8 +75,8 @@ export default function CommunitySpeakersPage() {
   return (
     <section aria-labelledby="speaker-page-title" className="aig-community-type min-h-screen bg-[radial-gradient(ellipse_at_92%_0%,#49235c,transparent_40rem),linear-gradient(145deg,#22143a,#101635_62%,#15142c)] pb-20 pt-24 text-[#F7EFE1]">
       <SpeakerFrontRow featured={featured} total={all.length} />
-      <SpeakerDirectory people={all} events={events} />
       <SpeakerTimeline chapters={chapters} />
+      <SpeakerDirectory people={all} events={events} />
       <nav aria-label="Archive pages" className="mt-7 flex flex-wrap justify-center gap-5 px-4 text-sm font-semibold text-sky-200">
         <Link href="/agenda" className="underline">Past event agendas</Link>
         <Link href="/events#archive" className="underline">All events</Link>

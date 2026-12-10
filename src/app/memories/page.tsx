@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 import styles from "./MemoriesArchive.module.css";
 import { MemoryFocus } from "@/components/MemoryFocus";
 import { Frame } from "@/components/Frame";
@@ -60,16 +59,6 @@ export default function MemoriesPage() {
           <h1>Memories<span>.</span></h1>
           <div><p>Meetup rooms, workbenches and the people who filled them.</p><a href="#memory-archive">Jump to the contact sheet ↓</a></div>
         </div>
-        <ul className={styles.strip} aria-label="From four different events">
-          {[4,6,8,10].flatMap(id=>{
-            const album=available.find(item=>item.id===id);
-            const photo=album?.photos[0];
-            return album&&photo?[<li key={id} data-memory-intro-event={id}>
-              <div><Image src={photo.src} alt="" fill sizes="(max-width:640px) 44vw, 24vw"/></div>
-              <Link href={`/events/${album.slug}`}>{album.name}</Link>
-            </li>]:[];
-          })}
-        </ul>
       </header>
       {hallway.some(photo => photo.role === "stack") && <div aria-hidden="true" data-memories-hallway>
         <SectionBoundary label="memories-hallway"><MemoriesHallway photos={hallway} /></SectionBoundary>
