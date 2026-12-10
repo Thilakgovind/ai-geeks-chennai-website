@@ -2,12 +2,12 @@
 
 A community website for finding the next AI Geeks Chennai meetup, revisiting past talks and photos, and keeping up with community projects and daily tech challenges.
 
-> **Repository status: documentation only.** The website application and media are not published in this repository, and this repository is not a live deployment. The features below describe the latest locally tested build, not features available to run from this checkout.
+> **Repository status: documentation only.** The website application and its full media archive are not published in this repository, and this repository is not a live deployment. The features below describe the latest locally tested build, not features available to run from this checkout.
 
 
 ![AI Geeks Chennai concept: responsive event portal with speakers and memories](docs/images/community-mockup.svg)
 
-*Design mockup, not a screenshot. The illustrations are original documentation assets; event photography is not included here.*
+*Design mockup, not a screenshot. This illustration is an original documentation asset. The two captioned photo reels below show selected real images.*
 
 ## End goal
 
@@ -32,6 +32,27 @@ Build a Chennai-first community site that answers three questions quickly: **Wha
 | **Projects** | Shows approved community projects and keeps submissions in a private review queue. Public intake still needs organizer setup. |
 | **Daily games and leaderboard** | Six playable tech challenges, daily progress, streaks, and a Chennai-midnight reset. Shared ranking was tested in isolation but is not enabled publicly. |
 
+
+
+## Photo previews
+
+### Speakers
+
+![Four speaker portraits with names and meetup labels](docs/images/speakers.gif)
+
+From left to right in the reel: **D. Meenakshi Sundaram**, **Pryadarshne Dharmaraj**, and **Samvardhan V G** at the YuniQ meetup, followed by **Jothika Ravichandran** at the Talentship meetup. Portraits are cropped from the AI Geeks Chennai [YuniQ announcement](https://www.linkedin.com/posts/ai-geeks-chennai_hello-geeks-we-have-organized-a-ai-meetup-activity-7269249507408637953-m7Qw) and [Talentship announcement](https://www.linkedin.com/posts/ai-geeks-chennai_aigeeks-aicommunity-langchain-activity-7432084896128512000-NXKF).
+
+### Events
+
+![Four event photos from YuniQ and Chennai AI Sangamam with identifying captions](docs/images/events.gif)
+
+The reel opens with the [December 2024 YuniQ meetup](https://www.linkedin.com/posts/ai-geeks-chennai_a-memorable-ai-geeks-december-meet-up-activity-7274300968861601793-RjsY), then shows the context-and-agents talk, community group photo, and caching session from [Chennai AI Sangamam](https://luma.com/3qyg13sm) in December 2026. This is a preview, not the full gallery.
+
+## Organization and source
+
+- **Built for:** [AI Geeks Chennai on GitHub](https://github.com/ai-geeks-chennai), the community this project serves.
+- **Application source:** [AI Geeks Chennai organization repository](https://github.com/ai-geeks-chennai/ai-geeks-chennai-2) (private; GitHub access required).
+- **This repository:** Public documentation and selected previews maintained under Thilak's account. It is not the application repository or a runnable demo.
 
 ## Architecture
 
