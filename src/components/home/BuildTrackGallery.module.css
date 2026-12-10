@@ -1,0 +1,22 @@
+.shell{width:min(1150px,calc(100% - 36px));margin:4.8rem auto;color:#faf3e8;border:1px solid #dd9d8a55;border-radius:22px;background:radial-gradient(ellipse at top right,#9d3158,transparent 55%),radial-gradient(ellipse at 0% 34%,#59449c,transparent 68%),#251a3b;padding:clamp(14px,3vw,38px);scroll-margin-top:5.5rem}
+.masthead{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #f7efe14a;padding-bottom:12px;letter-spacing:.14em;font-size:.66rem;font-weight:800;color:#ffcbbb}
+.heading{display:flex;align-items:end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:1.4rem 0 1.2rem}.heading h2{font-family:"Cabinet Grotesk",Satoshi,sans-serif;font-weight:900;font-size:clamp(2.6rem,5.5vw,5.15rem);line-height:.86;letter-spacing:-.057em;margin:0}.heading h2 span{color:#f5a68f}.heading p{max-width:31ch;margin:0;line-height:1.5;color:#ffeedf}
+.filters,.controls,.footer{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.filters{margin:1.3rem 0 .8rem}
+.filters button,.controls button{cursor:pointer;border:1px solid #f7efe18c;border-radius:22px;padding:7px 13px;color:#fff5ed;font-weight:750;font-size:.82rem;min-height:42px}.filters button[aria-pressed=true],.filters button:hover,.controls button:hover{background:#f7efe1;color:#211531}
+.showcase{display:grid;grid-template-columns:1.24fr 1fr;background:#17152e;border:1px solid #f7efe142;border-radius:13px;overflow:hidden;scroll-margin-top:5rem}
+.picture{min-height:330px;position:relative;background:#191a37;touch-action:pan-y}.picture :is(img),.thumb :is(img){object-fit:cover}.picture[data-kind=poster] img,.thumb[data-kind=poster] img{object-fit:contain}.picture[data-kind=poster]{background:linear-gradient(145deg,#462c4d,#1b1c39)}.badge,.noPicture{position:absolute;bottom:12px;left:12px;padding:5px 9px;border-radius:4px;background:#16142b;color:#fff3e4;font-size:.71rem;font-weight:800}
+.details{display:grid;grid-template-rows:1fr auto;align-items:center;padding:clamp(16px,3.4vw,42px);min-width:0}.details h3{font-family:"Cabinet Grotesk",Satoshi,sans-serif;font-size:clamp(1.55rem,4.2vw,3.9rem);font-weight:850;line-height:.98;letter-spacing:-.036em;text-wrap:balance;margin:.3rem 0 1.1rem;overflow-wrap:anywhere}
+.date{font-size:.74rem;font-weight:800;letter-spacing:.08em;color:#ffcbbb}.archiveLink,.footer a{display:inline-flex;gap:6px;align-items:center;text-decoration:underline;text-underline-offset:.27em;font-size:.86rem;font-weight:800;color:#ffdfcf}
+.controls{margin-top:15px;font-size:.78rem;font-weight:800}.controls button{width:42px;display:grid;place-items:center;padding:0}.controls span{padding:0 5px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0 16px;padding:0;list-style:none}.grid li{min-width:0;display:flex}.grid button{display:grid;grid-auto-rows:min-content;text-align:left;border:1px solid #f7efe148;border-radius:9px;overflow:hidden;cursor:pointer;background:#17152e;color:#fff6e9;width:100%}.grid button[aria-pressed=true]{border-color:#ffbcac;box-shadow:0 0 0 1px #ffbcac}.thumb{aspect-ratio:16/8;position:relative;background:#252542;display:block}.cardName{padding:8px 8px 6px;font-size:.76rem;font-weight:800;line-height:1.23;overflow-wrap:anywhere}.posterTag{font-size:.63rem;color:#ffccbb;margin:-2px 8px 7px}.footer{border-top:1px solid #f7efe155;margin-top:16px;padding-top:12px;gap:16px}
+.shell :is(a,button):focus-visible{outline:3px solid #ffcc86;outline-offset:3px}
+@media(max-width:760px){.shell{width:calc(100% - 22px);margin:3.2rem auto}.showcase{grid-template-columns:1fr}.picture{min-height:0;height:clamp(195px,53vw,330px)}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.details{gap:7px}}
+@media(max-width:480px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.masthead{font-size:.56rem}.heading p{font-size:.91rem}}
+
+.viewerLinks{display:flex;align-items:center;gap:10px 15px;flex-wrap:wrap}.viewerLinks button{min-height:35px;cursor:pointer}.showcase:focus-visible{outline:3px solid #ffcc86;outline-offset:4px}
+.coverIntro{margin:clamp(1.45rem,4vw,2.65rem) 0 .7rem;display:flex;align-items:center;justify-content:space-between;gap:10px;color:#ffe1d7;font-size:.75rem;font-weight:750}
+.coverIntro p:first-child{letter-spacing:.12em}
+.grid{margin-top:0;gap:clamp(9px,1.5vw,16px)}
+.heading{margin:clamp(1.4rem,3.4vw,2.6rem) 0 1.25rem}
+.heading h2{line-height:.94}
+.details{background:radial-gradient(ellipse at bottom right,#673057,transparent 65%),#221a3f}

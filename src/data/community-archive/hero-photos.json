@@ -1,0 +1,92 @@
+[
+  {
+    "src": "/community-assets/gallery/13/05-halftime-group.jpeg",
+    "title": "Chennai AI Sangamam",
+    "description": "AI Geeks Chennai at Chennai AI Sangamam",
+    "year": 2026,
+    "width": 1179,
+    "height": 788,
+    "role": "hallway"
+  },
+  {
+    "src": "/community-assets/gallery/10/linkedin-838ec73276a8.jpg",
+    "title": "Agentic AI at Enterprise Level",
+    "description": "AI Geeks Chennai at Agentic AI at Enterprise Level",
+    "year": 2026,
+    "width": 1024,
+    "height": 768,
+    "role": "hallway"
+  },
+  {
+    "src": "/community-assets/gallery/08/linkedin-4803403fe232.jpg",
+    "title": "February AI Meetup",
+    "description": "AI Geeks Chennai at February AI Meetup",
+    "year": 2026,
+    "width": 800,
+    "height": 600,
+    "role": "hallway"
+  },
+  {
+    "src": "/community-assets/gallery/07/linkedin-50c61ba5ae81.jpg",
+    "title": "Buildathon at SQ1",
+    "description": "AI Geeks Chennai at Buildathon at SQ1",
+    "year": 2026,
+    "width": 800,
+    "height": 600,
+    "role": "hallway"
+  },
+  {
+    "src": "/community-assets/gallery/06/linkedin-09fe2984db58.jpg",
+    "title": "AI Geeks Meetup at IBM",
+    "description": "AI Geeks Chennai at AI Geeks Meetup at IBM",
+    "year": 2025,
+    "width": 800,
+    "height": 372,
+    "role": "hallway"
+  },
+  {
+    "src": "/community-assets/gallery/05/linkedin-a490f2d1ad93.jpg",
+    "title": "Generative AI Meetup",
+    "description": "AI Geeks Chennai at Generative AI Meetup",
+    "year": 2025,
+    "width": 800,
+    "height": 600,
+    "role": "hallway"
+  },
+  {
+    "src": "/community-assets/gallery/04/linkedin-58540c8e40e0.jpg",
+    "title": "June AI Meetup at YuniQ",
+    "description": "AI Geeks Chennai at June AI Meetup at YuniQ",
+    "year": 2025,
+    "width": 1080,
+    "height": 1076,
+    "role": "hallway"
+  },
+  {
+    "src": "/community-assets/gallery/03/linkedin-b5546d3effb7.jpg",
+    "title": "Geek Coders × AI Geeks April Meetup",
+    "description": "AI Geeks Chennai at Geek Coders × AI Geeks April Meetup",
+    "year": 2025,
+    "width": 800,
+    "height": 360,
+    "role": "hallway"
+  },
+  {
+    "src": "/community-assets/gallery/02/linkedin-af0393b0b7e4.jpg",
+    "title": "InnovAIte: GeekCoders Workshop",
+    "description": "The InnovAIte machine-learning workshop at YuniQ",
+    "year": 2025,
+    "width": 800,
+    "height": 237,
+    "role": "hallway"
+  },
+  {
+    "src": "/community-assets/gallery/01/linkedin-e779c338b02b.jpg",
+    "title": "YuniQ December Meetup",
+    "description": "AI Geeks Chennai at YuniQ December Meetup",
+    "year": 2024,
+    "width": 800,
+    "height": 450,
+    "role": "hallway"
+  }
+]

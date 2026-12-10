@@ -1,0 +1,27 @@
+.page{padding:clamp(5.5rem,10vw,8rem) clamp(.85rem,5vw,3rem) clamp(3rem,8vw,6.5rem);color:#26213a;background:#faf5eb}
+.frame{max-width:73rem;margin:auto}
+.hero{color:#fff7eb;display:grid;gap:clamp(1.3rem,4vw,3.5rem);align-items:center;padding:clamp(1.25rem,5vw,3.75rem);border-radius:1.55rem;background:radial-gradient(ellipse at 86% 5%,#b94763 0%,transparent 66%),radial-gradient(ellipse at 4% 95%,#654da4,transparent 70%),#2b244b}
+.kicker{font-size:.7rem;font-weight:800;letter-spacing:.14em}
+.hero .kicker{color:#ffe0d3}
+.hero h1{max-width:12ch;font-family:"Cabinet Grotesk",Satoshi,system-ui,sans-serif;font-size:clamp(2.55rem,6vw,5.5rem);font-weight:830;letter-spacing:-.055em;line-height:.96;margin:.55rem 0 1rem}
+.hero p:not(.kicker){line-height:1.58;color:#fff1eb;max-width:55ch}
+.cta{display:inline-flex;align-items:center;gap:.55rem;margin-top:1.4rem;padding:.7rem .9rem;background:#ffe9aa;color:#312038;border-radius:.65rem;font-weight:800;text-decoration:none}
+.cta:hover{background:#fff0c6}
+.figure{margin:0;min-width:0}
+.figure>div{position:relative;aspect-ratio:3/2;overflow:hidden;border-radius:1rem;border:1px solid #ffddd295;background:#291f3e}
+.figure img{object-fit:cover}
+.figure figcaption{margin-top:.52rem;color:#ffe7dc;font-size:.78rem}
+.section{margin-top:clamp(2.5rem,6vw,4.7rem)}
+.section header{display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:.65rem}
+.section .kicker{color:#7b3a68}
+.section h2{font-weight:790;font-size:clamp(1.8rem,4vw,3rem);letter-spacing:-.045em;line-height:1}
+.section ul{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.75rem}
+.card{height:100%;display:grid;grid-template-columns:1fr auto;gap:.35rem .8rem;padding:1.15rem;border-radius:.85rem;color:#302342;background:#fffaf5;border:1px solid #e6d8de;text-decoration:none}
+.card:hover{background:#fff3f6;border-color:#9a618e}
+.card strong{font-size:1.08rem}
+.card span{grid-column:1/-1;color:#5c4c68;font-size:.94rem}
+.card svg{color:#7e4676}
+.next{display:flex;flex-wrap:wrap;gap:.6rem 1.25rem;margin-top:1.9rem}
+.next a{color:#633673;font-weight:750;text-decoration:underline;text-underline-offset:.2em}
+.cta:focus-visible,.card:focus-visible,.next a:focus-visible{outline:3px solid #a85795;outline-offset:4px}
+@media(min-width:780px){.hero{grid-template-columns:1.05fr minmax(0,1fr)}.section ul{grid-template-columns:repeat(3,minmax(0,1fr))}}

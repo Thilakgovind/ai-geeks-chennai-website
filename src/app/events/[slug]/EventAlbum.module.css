@@ -1,0 +1,18 @@
+.page{min-height:100vh;background:#13162c;color:#fff8f2;padding:clamp(5.75rem,10vw,7rem) clamp(.85rem,4vw,2.5rem) 5rem}
+.mast{display:grid;align-items:center;gap:clamp(1.15rem,4vw,3.2rem);padding:clamp(1.05rem,4.5vw,3.3rem);border:1px solid #a793e793;border-radius:1.2rem;background:radial-gradient(ellipse at 98% 4%,#895896 0%,transparent 67%),radial-gradient(ellipse at 0% 90%,#41489d,transparent 66%),#282048}
+.mast[data-media-kind="poster"]{background:radial-gradient(ellipse at top right,#8f493a,transparent 68%),radial-gradient(ellipse at 0 90%,#78406a,transparent 65%),#2d1d36;border-color:#efb78d8d}
+.copy{min-width:0}.kicker{font-size:.69rem;font-weight:800;letter-spacing:.13em;color:#f5d7ff}
+.copy h1{font:850 clamp(2.25rem,5.15vw,4.95rem)/.97 "Cabinet Grotesk",Satoshi,system-ui,sans-serif;letter-spacing:-.04em;margin:.52rem 0 1rem;text-wrap:balance;overflow-wrap:anywhere}
+.facts{display:flex;gap:.75rem 1.35rem;flex-wrap:wrap;margin:1.15rem 0;padding:0 0 0 .72rem;border-left:2px solid #ffc3e4}
+.facts dt{color:#f5d7ff;font-size:.65rem;font-weight:850;letter-spacing:.1em}.facts dd{font-size:.88rem;font-weight:750;margin:.17rem 0 0}
+.summary{color:#f9e9f4;line-height:1.57;max-width:52ch}
+.actions{display:flex;gap:.55rem 1rem;align-items:center;flex-wrap:wrap;margin-top:1.2rem}
+.actions a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:750;color:#ffeef7;text-decoration:underline;text-underline-offset:.22em}
+.actions a[href^="#"]{background:#ffe7af;color:#342637;padding:.45rem .75rem;border-radius:.5rem;text-decoration:none}
+.actions a[href^="#"]:hover{background:#fff4d6}
+.figure{margin:0;min-width:0}
+.cover{display:block;aspect-ratio:4/3;position:relative;border-radius:.85rem;border:1px solid #e8d3ff93;overflow:hidden;background:#191626}
+.cover img{object-fit:contain}
+.figure figcaption{font-size:.79rem;color:#f6ddec;margin-top:.5rem}
+.mast a:focus-visible{outline:3px solid #ffe4b1;outline-offset:4px}
+@media(min-width:850px){.mast:has(.figure){grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}}

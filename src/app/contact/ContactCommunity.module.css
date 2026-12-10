@@ -1,0 +1,20 @@
+.page{padding:clamp(5.5rem,10vw,8rem) clamp(.85rem,5vw,3rem) clamp(3rem,8vw,7rem);color:#231b35;background:#f7f2fa}
+.frame{max-width:69rem;margin:auto}
+.intro{display:grid;gap:1.6rem;align-items:end;padding:clamp(1.35rem,5.5vw,4rem);border-radius:1.5rem;color:#fff8ff;background:radial-gradient(ellipse at top right,#b72d77 0%,transparent 64%),radial-gradient(ellipse at bottom left,#3b4fb4,transparent 60%),#26183f}
+.kicker{font-size:.72rem;font-weight:800;letter-spacing:.13em;color:#ffe9f2}
+.intro h1{margin:.45rem 0 .85rem;font-size:clamp(2.55rem,7vw,5.7rem);line-height:.95;letter-spacing:-.055em;font-weight:760;text-wrap:balance}
+.intro p:not(.kicker){font-size:clamp(.94rem,2vw,1.12rem);color:#fff4fa;max-width:42ch;line-height:1.55}
+.mail,.card{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.72rem;align-items:center;text-decoration:none}
+.mail{grid-template-columns:auto minmax(0,1fr) auto;color:#2b1432;background:#fff0f7;border:1px solid white;border-radius:1rem;padding:.9rem}
+.mail:hover{background:#fff}
+.mail strong,.card strong{display:block;line-height:1.2}
+.mail small,.card small{display:block;line-height:1.4;margin-top:.33rem}
+.mail small{overflow-wrap:anywhere}
+.links{margin-top:clamp(2.2rem,6vw,4.2rem)}
+.links h2{font-weight:740;font-size:clamp(1.35rem,3.5vw,2rem);letter-spacing:-.025em}
+.links ul{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.72rem}
+.card{height:100%;color:#23182f;background:#fff;border:1px solid #e8deee;border-radius:1rem;padding:1rem}
+.card:hover{border-color:#9661a8;background:#fff8ff}
+.glyph{display:grid;place-items:center;width:2.35rem;height:2.35rem;border-radius:.68rem;color:#5a287c;background:#f1e1fa}
+.mail:focus-visible,.card:focus-visible{outline:3px solid #8253b0;outline-offset:4px}
+@media(min-width:690px){.intro{grid-template-columns:1.3fr minmax(0,1fr);column-gap:clamp(1.5rem,4vw,3.5rem)}.links ul{grid-template-columns:repeat(3,minmax(0,1fr))}}

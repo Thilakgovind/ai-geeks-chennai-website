@@ -1,0 +1,12 @@
+.mast{margin-bottom:17px;border-top:1px solid #ffeecc58;padding-top:12px;color:#f7efe1}.mast p,.marker{margin:0 0 13px;color:#ffd1aa;font-size:.68rem;letter-spacing:.15em;font-weight:850}.mast h1{font:900 clamp(3.3rem,9vw,7rem)/.86 "Cabinet Grotesk",Satoshi,system-ui,sans-serif;letter-spacing:-.06em;margin:0 0 12px}.mast h1 span{color:#f8aa83}.mast>span{color:#e8dbd2;font-size:.93rem}
+.ticket{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);border:1px solid #f0ab8b7f;border-radius:12px;background:linear-gradient(115deg,#502b2b,#3b2430 56%,#261c2d);color:#fff1e0;overflow:hidden;scroll-margin-top:6rem}
+.details,.stub{padding:clamp(15px,3vw,33px);min-width:0}.details{display:flex;flex-direction:column;justify-content:center}.marker{display:flex;align-items:center;gap:6px}.details h2{font:850 clamp(1.85rem,5vw,4.4rem)/.95 "Cabinet Grotesk",Satoshi,system-ui,sans-serif;letter-spacing:-.045em;margin:0;overflow-wrap:anywhere}.summary{line-height:1.5;margin:14px 0;color:#ffe7d6}.info{display:flex;flex-direction:column;gap:9px;font-size:.89rem;font-weight:750}.info span{display:flex;align-items:center;gap:8px}
+.stub{border-left:1px dashed #f5c6ab99;background:#251b2c}.buy,.source{display:flex;align-items:center;gap:7px;margin-top:12px;font-size:.85rem;font-weight:850}.buy{width:max-content;max-width:100%;background:#ffe3c3;color:#31202a;border-radius:6px;padding:10px 12px;min-height:44px}.buy:hover{background:#fff1dd}.source{color:#ffe0c5;text-decoration:underline;text-underline-offset:.25em}.buy:focus-visible,.source:focus-visible{outline:3px solid #ffb981;outline-offset:3px}
+@media(max-width:690px){.ticket{grid-template-columns:1fr}.stub{border-left:0;border-top:1px dashed #f5c6ab99}.summary{margin:8px 0 12px}}
+.original{display:grid;grid-template-columns:clamp(3.35rem,9vw,6rem) minmax(0,1fr) auto;align-items:center;gap:.7rem;max-width:23rem;margin-top:1.2rem;padding:.44rem .65rem .44rem .44rem;border-radius:.58rem;border:1px solid #ebc6e07a;color:#fff4ff;background:#2f1e38;text-decoration:none}
+.original img{display:block;width:100%;height:auto;border-radius:.28rem}
+.original strong,.original small{display:block;line-height:1.3}
+.original strong{font-size:.88rem}
+.original small{margin-top:.3rem;color:#edccec;font-size:.76rem}
+.original:hover{background:#41294d;border-color:#ffe4fd}
+.original:focus-visible{outline:3px solid #ffcfed;outline-offset:3px}

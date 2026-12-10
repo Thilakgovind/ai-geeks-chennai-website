@@ -2,7 +2,7 @@
 
 A community website for finding the next AI Geeks Chennai meetup, revisiting past talks and photos, and keeping up with community projects and daily tech challenges.
 
-> **Repository status: documentation only.** The website application and its full media archive are not published in this repository, and this repository is not a live deployment. The features below describe the latest locally tested build, not features available to run from this checkout.
+> **Source release.** This repository contains the approved AI Geeks Chennai application snapshot and its media. It is not a live deployment. GDG Chennai and Chennai React are design references, not the production identity.
 
 
 ![AI Geeks Chennai concept: responsive event portal with speakers and memories](docs/images/community-mockup.svg)
@@ -14,6 +14,17 @@ A community website for finding the next AI Geeks Chennai meetup, revisiting pas
 Build a Chennai-first community site that answers three questions quickly: **What’s next? Who should I learn from? How can I take part?** Keep the immersive intro and photo hallway for people who want them, but make the date, venue, tickets and community links easy to reach without waiting for animation.
 
 **Release bar:** A readable phone layout, real credited event assets, one clear action per section, and a tested Cloudflare preview. No fake live indicators or leaderboard entries. Aim to change one feature at a time, with a before/after that teammates can actually see.
+
+## Run locally
+
+Use Node.js 24 (the version used for the verified build).
+
+~~~bash
+npm ci
+npm run dev
+~~~
+
+Open http://localhost:3000. For release checks, run npm run build and npm run test:games. The local experience does not require production secrets. Ranked play, broadcast and submission workflows should remain off until an organizer configures them. The public source is a clean snapshot of 3ec9aa8; old organization history, internal audit notes, local drafts and deployment automation were not copied.
 
 ## Feature guide
 
@@ -55,7 +66,7 @@ The reel opens with the [December 2024 YuniQ meetup](https://www.linkedin.com/po
 
 - **Built for:** [AI Geeks Chennai on GitHub](https://github.com/ai-geeks-chennai), the community this project serves.
 - **Application source:** [AI Geeks Chennai organization repository](https://github.com/ai-geeks-chennai/ai-geeks-chennai-2) (private; GitHub access required).
-- **This repository:** Public documentation and selected previews maintained under Thilak's account. It is not the application repository or a runnable demo.
+- **This repository:** Public application snapshot, documentation and selected previews maintained under Thilak's account. It is not the production deployment.
 
 ## Architecture
 
@@ -99,7 +110,7 @@ flowchart TD
 - **Color:** Preserve the supplied multicolor panel. For the current local build, the motion chapters already include violet, teal, cobalt, coral and magenta treatments. Treat those as the existing baseline, not a substitute for the exact reference swatches. Keep text contrast high and reserve strong gradients for landmarks such as the hero or a section opener.
 - **Type:** The current pairing is [Cabinet Grotesk](https://www.fontshare.com/fonts/cabinet-grotesk) and [Satoshi](https://www.fontshare.com/fonts/satoshi). Compare [Author](https://www.fontshare.com/fonts/author) for editorial headings and [General Sans](https://www.fontshare.com/fonts/general-sans) for UI labels against real agenda, speaker and ticket copy. Keep a pairing only if it improves line breaks and mobile readability.
 - **Spacing:** Use a consistent inner gap for related controls, a visibly larger gap between content groups, and a wider outer gutter on desktop. Test 320, 390 and 768 px widths before accepting any layout. Keep type over a quiet surface even when the surrounding section is vivid.
-- **Next targeted edit:** Lead with the earlier Chennai rail / Chengalpattu Dev Carnival artwork rather than the purple announcement. Verify the exact original first, then keep the venue, date, organizer checkout, promo code and credit together. No new artwork is needed.
+- **Dev Carnival:** The earlier Chennai rail / Chengalpattu artwork leads on Events and Tickets. The venue, organizer checkout, promo code and source credit stay in place.
 
 ## Collaborating
 
@@ -133,7 +144,7 @@ flowchart LR
     Gate -->|Yes and approved| Public["Production Worker and custom domain"]
 ```
 
-- [ ] Confirm the release source and media reuse rights; this docs repo alone cannot deploy the site.
+- [ ] Use this approved release snapshot and keep any additional media subject to review.
 - [ ] Check the Next.js app and runtime-dependent routes against OpenNext. Test a Wrangler preview before configuring production.
 - [ ] Set secrets and bindings outside Git. Validate persistence for projects and ranked scores on the real Worker runtime before enabling them.
 - [ ] Smoke-test event routes, assets, checkout links, offline states, accessibility and mobile layout.
@@ -167,4 +178,4 @@ The boosters were used as review references, not installed as application depend
 
 The last isolated local production build passed **26/26 tests**. Browser checks covered desktop and narrow mobile layouts, photo navigation, the preserved motion, and all 13 individual event URLs.
 
-To report an issue, include the feature, what you expected, what happened, and the device or viewport. This public repository does not yet contain the application or a local setup command. Do not attach private code, unpublished media, or credentials to a public issue.
+To report an issue, include the feature, what you expected, what happened, and the device or viewport. Do not attach private records, unpublished media, or credentials to an issue.

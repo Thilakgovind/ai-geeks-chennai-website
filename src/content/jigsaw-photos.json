@@ -1,0 +1,38 @@
+[
+  {
+    "src": "/images/events/event-01.webp",
+    "title": "Full House Auditorium",
+    "year": 2025,
+    "description": "A speaker facing a packed auditorium from the front of the stage."
+  },
+  {
+    "src": "/images/events/event-02.webp",
+    "title": "Opening on Stage",
+    "year": 2024,
+    "description": "Two hosts opening AI Geeks Chennai 2024 in front of the title slide."
+  },
+  {
+    "src": "/images/events/event-09.webp",
+    "title": "Badges Held Up",
+    "year": 2025,
+    "description": "Attendees holding their badges above the seats."
+  },
+  {
+    "src": "/images/events/event-04.webp",
+    "title": "AI Geeks Group Photo",
+    "year": 2024,
+    "description": "Attendees, speakers and volunteers gathered on stage."
+  },
+  {
+    "src": "/images/events/event-05.webp",
+    "title": "Keynote Hall",
+    "year": 2025,
+    "description": "The auditorium watching the keynote play on the main screen."
+  },
+  {
+    "src": "/images/events/event-10.webp",
+    "title": "About AI Geeks Chennai",
+    "year": 2024,
+    "description": "A speaker introducing AI Geeks Chennai community on stage."
+  }
+]

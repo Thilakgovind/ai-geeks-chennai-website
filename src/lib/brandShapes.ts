@@ -1,0 +1,14 @@
+/**
+ * Public URLs of the brand-shape SVGs in public/brand-shapes.
+ *
+ * This used to list the directory with `fs.readdirSync` at render time, but
+ * the Workers runtime has no real filesystem for `public/` (assets are
+ * served through the ASSETS binding), so that crashed on every ISR
+ * revalidation in production. Add or remove an SVG here when the directory
+ * changes.
+ */
+const BRAND_SHAPE_FILES = ["neural-node.svg", "neural-branch.svg", "neural-link.svg"];
+
+export function getBrandShapes(): string[] {
+  return BRAND_SHAPE_FILES.map((file) => `/brand-shapes/${file}`);
+}

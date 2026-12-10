@@ -1,0 +1,224 @@
+[
+  {
+    "id": 1,
+    "slug": "yuniq-december",
+    "date": "2024-12-14",
+    "title": "YuniQ December Meetup",
+    "venue": "YuniQ",
+    "communityCredits": null,
+    "summary": "AI for everyone, biological inspirations for AI, and computer vision for document retrieval",
+    "source": "https://www.linkedin.com/posts/ai-geeks-chennai_a-memorable-ai-geeks-december-meet-up-activity-7274300968861601793-RjsY",
+    "sourceStatus": "provided",
+    "notes": null,
+    "sponsors": [],
+    "media": {
+      "cover": null,
+      "gallery": []
+    }
+  },
+  {
+    "id": 2,
+    "slug": "geek-coders-collaboration",
+    "date": "2025-01-11",
+    "title": "InnovAIte: GeekCoders Workshop",
+    "venue": "YuniQ, TICEL Bio Park Phase II, Taramani",
+    "communityCredits": "GeekCoders and Developer Students Club, SRM IST Ramapuram",
+    "summary": "A talk on how businesses use AI, followed by a hands-on workshop on training a first machine-learning model.",
+    "source": "https://luma.com/m7kepwxr",
+    "sourceStatus": "provided",
+    "notes": "AI Geeks contributed one speaker. About 80 attendees per the supplied summary.",
+    "sponsors": [],
+    "media": {
+      "cover": null,
+      "gallery": []
+    }
+  },
+  {
+    "id": 3,
+    "slug": "synergech-april",
+    "date": "2025-04-26",
+    "title": "Geek Coders × AI Geeks April Meetup",
+    "venue": "Synergech",
+    "communityCredits": "Geek Coders",
+    "summary": "LLMs, AGI, RAG and CAG; 70 attendees per supplied summary",
+    "source": "https://www.linkedin.com/posts/geekcoders_what-an-inspiring-morning-at-synergech-chennai-activity-7322848982873837568-14wO",
+    "sourceStatus": "provided",
+    "notes": "Additional venue recap: https://www.linkedin.com/posts/synergech_aichennai-agenticai-microsoftcopilotstudio-activity-7323297845992636417-LQUW",
+    "sponsors": [],
+    "media": {
+      "cover": null,
+      "gallery": []
+    }
+  },
+  {
+    "id": 4,
+    "slug": "yuniq-june",
+    "date": "2025-06-21",
+    "title": "June AI Meetup at YuniQ",
+    "venue": "YuniQ",
+    "communityCredits": null,
+    "summary": "Prompt engineering, vision-language models and MCP; 80 attendees per supplied summary",
+    "source": "https://www.linkedin.com/posts/arun-j-2b8298297_connections-ai-aicommunity-ugcPost-7343611001478553600-E6AW",
+    "sourceStatus": "provided",
+    "notes": null,
+    "sponsors": [],
+    "media": {
+      "cover": null,
+      "gallery": []
+    }
+  },
+  {
+    "id": 5,
+    "slug": "thoughtworks-genai",
+    "date": "2025-08-30",
+    "title": "Generative AI Meetup",
+    "venue": "Thoughtworks",
+    "communityCredits": null,
+    "summary": "Generative AI sessions; 70 attendees per supplied summary",
+    "source": "https://www.linkedin.com/posts/dharshinigs_genai-aicommunity-innovation-ugcPost-7367605594926546945-uuiX",
+    "sourceStatus": "provided",
+    "notes": null,
+    "sponsors": [],
+    "media": {
+      "cover": null,
+      "gallery": []
+    }
+  },
+  {
+    "id": 6,
+    "slug": "ibm-october",
+    "date": "2025-10-11",
+    "title": "AI Geeks Meetup at IBM",
+    "venue": "IBM Chennai",
+    "communityCredits": null,
+    "summary": "LangChain and LangGraph; the recap also mentions an iOS development demo",
+    "source": "https://www.linkedin.com/posts/srirams-india_had-a-productive-weekend-at-the-ibm-chennai-ugcPost-7383071850291056640-H_Vp",
+    "sourceStatus": "provided",
+    "notes": null,
+    "sponsors": [],
+    "media": {
+      "cover": null,
+      "gallery": []
+    }
+  },
+  {
+    "id": 7,
+    "slug": "sq1-buildathon",
+    "date": "2026-01-24",
+    "title": "Buildathon at SQ1",
+    "venue": "SQ1",
+    "communityCredits": null,
+    "summary": "Buildathon; link is a participant recap",
+    "source": "https://www.linkedin.com/posts/mithin-krishna-ns_skillsyncx-startupjourney-hackathonexperience-ugcPost-7421183188578000896-zUSB",
+    "sourceStatus": "provided",
+    "notes": null,
+    "sponsors": [],
+    "media": {
+      "cover": null,
+      "gallery": []
+    }
+  },
+  {
+    "id": 8,
+    "slug": "talentship-february",
+    "date": "2026-02-28",
+    "title": "February AI Meetup",
+    "venue": "Talentship",
+    "communityCredits": null,
+    "summary": "Multi-agent AI and LangGraph",
+    "source": "https://www.linkedin.com/posts/jothika-r2031_aigeekschennai-multiagent-langgraph-ugcPost-7433853254889033728-kkrL",
+    "sourceStatus": "provided",
+    "notes": null,
+    "sponsors": [],
+    "media": {
+      "cover": null,
+      "gallery": []
+    }
+  },
+  {
+    "id": 9,
+    "slug": "pearson-verticals-horizons",
+    "date": "2026-06-06",
+    "title": "Verticals and Horizons of AI",
+    "venue": "Pearson India, Chennai",
+    "communityCredits": "Women in Product Marketing",
+    "summary": "AI-driven software engineering, product marketing, panel and quiz",
+    "source": "https://luma.com/z9tbxf4a",
+    "sourceStatus": "verified-listing",
+    "notes": "Pearson is a venue partner, not a confirmed sponsor. Organizer announcement: https://www.linkedin.com/posts/women-in-product-marketing_wipm-productmarketing-pmm-activity-7467597512346869764-WQSC",
+    "sponsors": [],
+    "media": {
+      "cover": null,
+      "gallery": []
+    }
+  },
+  {
+    "id": 10,
+    "slug": "enterprise-agentic-ai",
+    "date": "2026-09-26",
+    "title": "Agentic AI at Enterprise Level",
+    "venue": "IBM India, Taramani",
+    "communityCredits": "SRMIST Vadapalani and IBM; also listed as a GDG Chennai DevFest Roadshow",
+    "summary": "Enterprise AI agents, Kubernetes incident investigation and AI guardrails",
+    "source": "https://gdg.community.dev/events/details/google-gdg-chennai-presents-devfest-roadshow-7-agentic-ai-at-enterprise-level/",
+    "sourceStatus": "verified-listing",
+    "notes": "Confirm preferred event naming and partner credits before publication.",
+    "sponsors": [],
+    "media": {
+      "cover": null,
+      "gallery": []
+    }
+  },
+  {
+    "id": 11,
+    "slug": "open-source-in-ai",
+    "date": "2026-11-11",
+    "title": "Open Source in the Age of AI: From Code Generation to Real-World Impact",
+    "venue": "Online",
+    "communityCredits": null,
+    "summary": "Open-source development and practical AI-assisted contributions",
+    "source": "https://unstop.com/workshops-webinars/open-source-in-the-age-of-ai-workshop-from-code-generation-to-real-world-impact-open-source-in-the-ag-1798740",
+    "sourceStatus": "verified-listing",
+    "notes": "Organizer listed on Unstop; speaker recap: https://in.linkedin.com/in/hari-nikesh-r-930bb723a",
+    "sponsors": [],
+    "media": {
+      "cover": null,
+      "gallery": []
+    }
+  },
+  {
+    "id": 12,
+    "slug": "prompt-war",
+    "date": "2026-11-21",
+    "title": "Prompt War",
+    "venue": null,
+    "communityCredits": null,
+    "summary": "AI buildathon with a top-10 finale announced for November 21",
+    "source": "https://luma.com/vjhdar37",
+    "sourceStatus": "verified-listing",
+    "notes": "Organizer listing documents an online pre-session on November 4, submissions November 10–15, and the finale on November 21. Finale venue and sponsor credits are unconfirmed.",
+    "sponsors": [],
+    "media": {
+      "cover": null,
+      "gallery": []
+    },
+    "alternateDate": "2026-11-04"
+  },
+  {
+    "id": 13,
+    "slug": "chennai-ai-sangamam",
+    "date": "2026-12-05",
+    "title": "Chennai AI Sangamam",
+    "venue": "Comcast Office, Chennai",
+    "communityCredits": "DevCarnival pre-conference; see listing for host credits",
+    "summary": "Community talks, quizzes and networking",
+    "source": "https://luma.com/3qyg13sm",
+    "sourceStatus": "verified-listing",
+    "notes": "Use approved photos from Thilak’s event set; do not infer sponsors from the venue.",
+    "sponsors": [],
+    "media": {
+      "cover": null,
+      "gallery": []
+    }
+  }
+]

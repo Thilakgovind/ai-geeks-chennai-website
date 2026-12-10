@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AI Geeks Chennai//Community Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:anniversary-2026-12-12@aigeeks.community
+DTSTAMP:20261209T214000Z
+DTSTART:20261212T033000Z
+SUMMARY:AI Geeks Chennai Second Anniversary
+LOCATION:YuniQ\, 4th floor\, TICEL Bio Park Phase II\, Taramani\, Chennai
+DESCRIPTION:Codex workshop\, agent demos and a hands-on buildathon.
+  Follow AI Geeks Chennai for registration updates.
+END:VEVENT
+END:VCALENDAR

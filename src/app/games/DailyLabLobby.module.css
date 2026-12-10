@@ -1,0 +1,23 @@
+.shell{min-height:100vh;color:#f7efe1;background:#0a1425;padding:6rem 16px 4rem}.hero,.wrap{width:min(1100px,100%);margin-inline:auto}.hero{display:grid;grid-template-columns:1fr auto;align-items:end;gap:15px;border:1px solid #92bfd66e;border-radius:13px;background:linear-gradient(115deg,#233c59,#172e48 57%,#152335);padding:clamp(15px,3vw,36px)}.hero h1{font:900 clamp(3rem,8vw,7rem)/.86 "Cabinet Grotesk",Satoshi,system-ui,sans-serif;letter-spacing:-.06em;margin:0}.label{color:#aee1e0;font-weight:850;font-size:.69rem;letter-spacing:.15em;margin:0 0 12px}.lede{color:#dfeef6;margin:13px 0 9px}.primary{display:inline-flex;align-items:center;gap:7px;background:#dff1e8;color:#183846;font-size:.85rem;font-weight:850;padding:9px 12px;border-radius:5px;min-height:42px}.reset{display:grid;gap:4px;border-left:1px solid #a4d7e3aa;padding-left:15px;color:#bee3ec;font-size:.7rem;font-weight:850;letter-spacing:.12em}.reset strong{font-size:clamp(1.65rem,5vw,3.4rem);font-variant-numeric:tabular-nums;letter-spacing:-.02em;line-height:1;color:#f5efe3}
+.section,.resources{scroll-margin-top:5rem;margin:1.3rem 0}.section h2,.resources h2{font:850 clamp(1.4rem,3.6vw,2.8rem)/1 "Cabinet Grotesk",Satoshi,system-ui,sans-serif;letter-spacing:-.035em;margin:0 0 10px}.steps,.grid,.resources ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:0}.steps li,.resources li{padding:11px;border-block-start:1px solid #77a7c2;color:#c6ddec;font-size:.83rem;line-height:1.4}.number{font-weight:850;margin-bottom:6px;display:block;color:#abe2e1}.steps h3{color:#f7efe1;font-weight:850;margin:0 0 4px}.note{font-size:.84rem;line-height:1.45;color:#c6ddec;margin:12px 0 18px}
+.grid li{min-width:0}.game{display:block;min-width:0;min-height:140px;height:100%;border:1px solid #93b8d36b;border-radius:8px;padding:12px;background:#162842;color:#f4ecdc}.game:hover{border-color:#a5dede;background:#20384d}.game h3{font-size:1.02rem;font-weight:850;margin:.4rem 0}.game p,.game small{color:#cde7ee;font-size:.78rem;line-height:1.4}.game small{display:inline-block;margin-top:5px;color:#ffe0b7}.gameTop{display:flex;align-items:center;gap:7px;color:#bcebe5;font-size:.71rem;font-weight:850}.resources a{display:inline-flex;align-items:center;gap:5px;font-size:.83rem;font-weight:850;color:#d1edef;text-decoration:underline;text-underline-offset:.22em}.shell :is(button,a):focus-visible{outline:3px solid #aee1e0;outline-offset:3px}
+@media(max-width:720px){.grid,.resources ul{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1fr}.reset{display:flex;flex-wrap:wrap;align-items:center;gap:8px;border-left:0;border-top:1px solid #a4d7e388;padding:8px 0 0}.steps{grid-template-columns:1fr}.game{min-height:0}}
+
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px}.rankLink{display:inline-flex;align-items:center;gap:6px;min-height:42px;color:#ddf2f3;font-size:.85rem;font-weight:800;text-decoration:underline;text-underline-offset:.22em}.reset strong{font-size:clamp(1.6rem,4.25vw,2.8rem);min-width:8ch}.shell :global(#overall-leaderboard){scroll-margin-top:6rem}
+
+.practiceSummary{min-height:1.4rem;margin:0 0 13px;color:#cde7ee;font-size:.84rem}.gameTags{display:flex;flex-wrap:wrap;gap:0 8px}.game .solved{display:inline-flex;align-items:center;gap:4px;color:#bdeee1;font-weight:800}
+
+/* Distinct lanes make five ranked puzzles and the practice lane easy to scan. */
+.section:not(:first-child){margin-block:clamp(2rem,4.5vw,3.85rem)}
+.steps,.grid,.resources ul{gap:clamp(.65rem,1.75vw,1.05rem)}
+.game{--lane:#d6dcff;--lane-edge:#a3aeec88;--lane-tint:#45367b;background:radial-gradient(ellipse at 90% 6%,var(--lane-tint),transparent 72%),#171c36;border-color:var(--lane-edge);padding:clamp(.9rem,1.8vw,1.3rem);min-height:10rem;display:flex;flex-direction:column}
+.game:hover{background:radial-gradient(ellipse at 90% 6%,var(--lane-tint),transparent 98%),#211e3d;border-color:var(--lane)}
+.game[data-game-card="1"]{--lane:#f5cbff;--lane-edge:#bd8be193;--lane-tint:#4e2a76}
+.game[data-game-card="2"]{--lane:#fbedb8;--lane-edge:#daa05c92;--lane-tint:#574052}
+.game[data-game-card="3"]{--lane:#bdf3dc;--lane-edge:#62d3ba90;--lane-tint:#245455}
+.game[data-game-card="4"]{--lane:#ffcce6;--lane-edge:#eb84a094;--lane-tint:#592e61}
+.game[data-game-card="5"]{--lane:#c4e9ff;--lane-edge:#83b0f49c;--lane-tint:#2c4c80}
+.gameTop{color:var(--lane)}
+.game h3{font-size:clamp(1rem,2vw,1.24rem);line-height:1.13;margin:.63rem 0 .4rem}
+.gameTags{padding-top:.38rem;margin-top:auto}
+@media(max-width:425px){.grid{grid-template-columns:1fr}.game{min-height:0}.section:not(:first-child){margin-block:2.25rem}}
