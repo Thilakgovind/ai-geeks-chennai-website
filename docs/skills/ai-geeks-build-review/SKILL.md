@@ -16,3 +16,7 @@ The deliverable is one functional local site, not a mockup or a report. Start wi
 5. Update project guidance only for a confirmed repeatable lesson or design choice. Update progress with commit, command or entry point, result, and remaining blocker. Avoid repeating unchanged reports. Before handing back, distinguish working and verified, built but unverified, and not built.
 
 The current user request is local only. Cloudflare readiness can be reviewed, but no main merge, deployment, live credentials, or public intake/ranking changes follow from this skill. Use Codex first; consider Google AI Studio or Antigravity only for explicitly authorized work with public references or sanitized inputs.
+
+## Krusta guide
+
+Use the actual [AI Geeks mascot source](https://github.com/aaryajain-tech/AIGeeks_3D_Mascot) and supplied mockups. Upstream spells it “Crysta”; use “Krusta” as the requested site-facing guide label. Keep the original artwork intact. No license was found in the repository root; keep original files local and do not redistribute the source/assets without the owner's authorization. The guide should link to real workshops, games, projects and speaker application; never require the 3D asset for site navigation. Use a lightweight first state, load 3D only on request, and keep keyboard, touch, reduced-motion, and missing-asset fallbacks.
