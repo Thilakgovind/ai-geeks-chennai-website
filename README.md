@@ -34,6 +34,8 @@ Build a Chennai-first community site that answers three questions quickly: **Wha
 
 
 
+[Download the docs and preview ZIP](https://github.com/Thilakgovind/ai-geeks-chennai-website/raw/refs/heads/main/downloads/ai-geeks-public-preview.zip). It includes the README, two GIFs, two screenshots, and the illustrations, but not the application source.
+
 ## Website previews
 
 ![Desktop screenshot showing the YuniQ opening chapter, neural web and horizontal chapter selector](docs/images/home-desktop.jpg)
