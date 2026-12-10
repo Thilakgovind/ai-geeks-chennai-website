@@ -1,6 +1,6 @@
 # AI Geeks Chennai Website
 
-A community website for finding the next AI Geeks Chennai meetup, revisiting past talks and photos, and keeping up with community projects and daily tech challenges.
+A Chennai-led AI community website to explore what members build, learn from past workshops and talks, and find the next meetup.
 
 > **Source release.** This repository contains the approved AI Geeks Chennai application snapshot and its media. It is not a live deployment. GDG Chennai and Chennai React are design references, not the production identity.
 
@@ -9,9 +9,32 @@ A community website for finding the next AI Geeks Chennai meetup, revisiting pas
 
 *Design mockup, not a screenshot. This illustration is an original documentation asset. The two captioned photo reels below show selected real images.*
 
+## Current direction: GDG-inspired archive, AI Geeks work first
+
+The first design pass used [GDG Chennai Memories](https://devfest.gdgchennai.in/memories) as a reference for scroll storytelling. Keep our Memories hallway and swipe gallery, with real, credited AI Geeks media. The next pass uses [Ashik's portfolio](https://ash-port-main.vercel.app/) for a compact intro and photo-led two-column Works index. The homepage should show what AI Geeks builds and which workshops it has run. Give confirmed sponsors and partners a clear credit, keep upcoming events secondary, and put timetables on their own event pages.
+
+| Reference | What to take from it |
+| --- | --- |
+| [Ash Portfolio](https://ash-port-main.vercel.app/) and [Works](https://ash-port-main.vercel.app/works) | Primary baseline: page width, intro proportions, spacing, image placement and card rhythm. |
+| [FormsReach](https://ash-port-main.vercel.app/works/formsreach) | One strong image that demonstrates the work, plus concise copy. |
+| [ForturaTech](https://ash-port-main.vercel.app/works/forturatech) | Clear introductory hierarchy and clean organization presentation. |
+| [Namma Flutter Merch](https://ash-port-main.vercel.app/works/nmstore) | A scannable collection of related cards. Do not reproduce the shop or checkout. |
+
+The private Ashik portfolio source was pulled and inspected at `6cee165` on an authorized machine. It includes the three supporting case-study pages and their assets, not proof of three standalone app repositories. Do not commit the private source, archive, or Ashik's artwork to this public repo.
+
+**Current status:** the historical source and screenshots below describe the existing release. A separate local homepage experiment was built and reviewed, but did not match the intended reference and is not approved for release. The new effects below are selected for separate prototypes, **not shipped**.
+
+- **Intro and logo:** preserve the existing AI Geeks logo and ball-like jump into the header; prototype a separate scroll response after it settles. Keep a static fallback.
+- **Neural network:** prototype [Magnetic Filings](https://motion.dev/examples/react-magnetic-filings)-inspired cursor response while keeping the existing network and equal node sizes.
+- **Cards and layout:** Ashik-style gentle lift for Works cards; [Shared Layout](https://motion.dev/docs/react-layout-animations) for one cover-to-detail interaction, with normal navigation as fallback.
+- **Gallery:** retain the GDG-style hallway and swipe. First local HTML response was 6.47 s; repeats 0.27–0.38 s in the development build. This does not measure fully rendered photos or swipe readiness, and the reported 25 s is not reproduced.
+- **Extra transition:** [S.dot AI](https://sdotai.com/) Transition Lab first; Origami is a separate alternative when its exact reference is available. [Slides Explore](https://slides.com/explore) is a separate pacing reference, not Ashik's source or a site dependency. The mascot waits for the original asset.
+
+Start with the [project change checklist](docs/PROJECT-INSTRUCTIONS.md), [motion implementation and test plan](docs/MOTION-PLAYBOOK.md), and [collaborator instructions](CONTRIBUTING.md).
+
 ## End goal
 
-Build a Chennai-first community site that answers three questions quickly: **What’s next? Who should I learn from? How can I take part?** Keep the immersive intro and photo hallway for people who want them, but make the date, venue, tickets and community links easy to reach without waiting for animation.
+Build a Chennai-first community site that answers three questions quickly: **What have we built and taught? Who helped make it happen? How can I take part?** Keep the immersive intro and photo hallway for people who want them, but make the date, venue, tickets and community links easy to reach without waiting for animation.
 
 **Release bar:** A readable phone layout, real credited event assets, one clear action per section, and a tested Cloudflare preview. No fake live indicators or leaderboard entries. Aim to change one feature at a time, with a before/after that teammates can actually see.
 
@@ -35,7 +58,7 @@ Open http://localhost:3000. For release checks, run npm run build and npm run te
 | **Agenda** | Opens directly to the selected event’s program. Visitors can expand sessions and save them on their device across events. |
 | **Speakers** | A single portrait-led page with 39 speakers, search and filters, expandable spotlights, and LinkedIn links where verified. Exact quotes and paraphrased takeaways are treated differently. |
 | **Memories and photo library** | Preserves the scroll-through hallway. Adds event filters and a swipeable, keyboard-accessible photo viewer. The archive has 55 photos from 10 events; the other three event covers are labeled posters. |
-| **Tickets and Dev Carnival** | Shows the original purple community-partner poster, venue and transport information, organizer checkout, and the copyable promo code `AIGEEKSCHENNAI`. The checkout button is the reliable path; the original poster’s printed QR was not verified. |
+| **Tickets and Dev Carnival** | Shows community-partner artwork, venue and transport information, organizer checkout, and the copyable promo code `AIGEEKSCHENNAI`. The checkout button is the reliable path; the original poster’s printed QR was not verified. |
 | **Hackathons** | Presents the buildathon as a numbered run sheet, with previous build events and their photo or poster archives. |
 | **Live** | Shows broadcast status and alternatives when offline. It does not claim a live stream without an official broadcast configured. |
 | **Join and credits** | Uses labeled community links and distinguishes venue hosts, sponsors, and community partners, with credits tied to individual events. |
