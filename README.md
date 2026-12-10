@@ -34,24 +34,8 @@ Build a Chennai-first community site that answers three questions quickly: **Wha
 
 
 
-[Download the docs and preview ZIP](https://github.com/Thilakgovind/ai-geeks-chennai-website/raw/refs/heads/main/downloads/ai-geeks-public-preview.zip). It includes the README, two GIFs, two screenshots, and the illustrations, but not the application source.
+[Download the docs and preview ZIP](https://github.com/Thilakgovind/ai-geeks-chennai-website/raw/refs/heads/main/downloads/ai-geeks-public-preview.zip). It includes the README, two GIFs, and the concept illustrations, but not the application source.
 
-## Website previews
-
-![Desktop screenshot showing the YuniQ opening chapter, neural web and horizontal chapter selector](docs/images/home-desktop.jpg)
-
-**Desktop:** The opening chapter pairs the real YuniQ meetup photo with the story, chapter controls, and a direct link to the photo library.
-
-<details>
-<summary>View the mobile homepage</summary>
-
-![Mobile screenshot showing the YuniQ image above the headline and stacked chapter controls](docs/images/home-mobile.jpg)
-
-**Mobile:** The image moves above the headline and the chapter selector wraps, so the page can be read and used without horizontal overflow.
-
-</details>
-
-These are screenshots of the local preview, not a deployed site.
 
 ## Photo previews
 
