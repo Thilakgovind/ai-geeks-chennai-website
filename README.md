@@ -75,6 +75,13 @@ This is a frame from the actual hallway animation. The interactive version moves
 
 The next-meetup card puts the date, venue, event details and travel information together before the event archive.
 
+### Tickets: organizer checkout
+
+![AI Geeks Tickets page showing the Dev Carnival poster, coupon, and checkout button](docs/images/release-tickets.jpg)
+
+The Dev Carnival ticket card keeps the Chennai artwork, the coupon, and official KonfHub checkout in one place. The rail stripe ties this step to Home and Events without replacing the original poster.
+
+
 ### Agenda: past programs and saved sessions
 
 ![AI Geeks Agenda page with the YuniQ December meetup and session controls](docs/images/release-agenda.jpg)
